@@ -15,7 +15,6 @@ export default function SmoothScroll({
     const lenis = new Lenis({
       lerp: 0.1,          // smooth but controlled
       smoothWheel: true,
-      smoothTouch: false,
     });
 
     lenisRef.current = lenis;
