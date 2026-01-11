@@ -44,13 +44,18 @@ export default function ParallaxCard({ img, title, body }: ParallaxCardProps) {
       className="relative h-screen w-full overflow-hidden"
     >
       {/* Image wrapper (THIS is what GSAP animates) */}
-      <div ref={imageWrapperRef} className="absolute inset-0 scale-[1.3]">
+      <div
+        ref={imageWrapperRef}
+        className="absolute inset-0 scale-[1.15] will-change-transform"
+      >
         <Image
           src={img}
           alt={title}
           fill
+          priority
+          sizes="100vw"
           className="object-cover"
-          priority={false}
+          placeholder="blur"
         />
       </div>
 
