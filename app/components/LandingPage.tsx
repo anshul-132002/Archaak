@@ -6,7 +6,7 @@ import { ArrowUpRight } from "lucide-react";
 import { AnimatePresence, easeIn, motion } from "framer-motion";
 function LandingPage() {
   return (
-    <section className="relative min-h-screen bg-stone-900 text-white dark:bg-black">
+    <section className="relative min-h-screen  text-white dark:bg-black">
       {/* HERO */}
       <div className="flex min-h-[calc(100vh-4rem)] items-center justify-between px-16 gap-10">
         {/* TEXT */}

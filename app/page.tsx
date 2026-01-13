@@ -6,7 +6,7 @@ import Marquee from "./components/Marquee";
 
 export default function Home() {
   return (
-    <div className="flex flex-col min-h-screen bg-zinc-900 font-sans dark:bg-black  text-white">
+    <div className="flex flex-col min-h-screen bg-black font-sans dark:bg-black  text-white">
       <LandingPage />
       <Marquee />
       <AboutPage/>
