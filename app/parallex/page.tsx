@@ -14,7 +14,7 @@ import ParallaxCard from "../components/ParallaxCard";
 
 export default function Page() {
   return (
-    <div className="min-h-screen pt-20 text-white">
+    <div className="min-h-screen pt-20 text-white bg-zinc-800">
       {/* HERO */}
       <motion.section className="flex flex-col min-h-[40vh] items-center justify-center gap-3">
         <motion.h1
